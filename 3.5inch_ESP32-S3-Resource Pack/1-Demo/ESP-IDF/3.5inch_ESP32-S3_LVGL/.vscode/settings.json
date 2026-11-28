@@ -1,0 +1,7 @@
+{
+    "idf.espIdfPathWin": "d:\\ESP_IDF\\5_4_2\\v5.4.2\\esp-idf",
+    "idf.toolsPathWin": "d:\\ESP_IDF\\5_4_2\\mytools",
+    "idf.pythonInstallPath": "d:\\ESP_IDF\\5_4_2\\mytools\\tools\\idf-python\\3.11.2\\python.exe",
+    "idf.portWin": "COM15",
+    "idf.flashType": "UART"
+}
